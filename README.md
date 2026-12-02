@@ -74,6 +74,6 @@ The pages don't show a SHA-256: it would sit beside the file it describes, so an
 
 `pufmachelper@gmail.com`, on the privacy and support pages in both languages. The iPhone app shows the same address, so change both together.
 
-## Before the iPhone app ships
+## App Store link
 
-- The App Store button reads "coming soon" and the second setup step says the app is coming. Replace both with the App Store link once the app has one.
+The home pages link to Pouf on the App Store at `https://apps.apple.com/app/id6837284409`, in the hero button and the second setup step, in both languages. The link has no country, so Apple opens the visitor's own storefront.

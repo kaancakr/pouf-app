@@ -6,29 +6,27 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <link>https://kaancakr.github.io/pouf-app/appcast.xml</link>
         <language>en</language>
         <item>
-            <title>Pouf Helper 1.1.0</title>
-            <pubDate>Fri, 20 Nov 2026 17:04:50 +0000</pubDate>
-            <sparkle:version>3</sparkle:version>
-            <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+            <title>Pouf Helper 1.2.0</title>
+            <pubDate>Wed, 02 Dec 2026 15:54:24 +0000</pubDate>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <description xml:lang="en"><![CDATA[
 <ul>
-<li>Pouf Helper can now check for updates and install them for you. It asks first, and you can turn automatic checks on or off in Settings.</li>
-<li>Settings… in the menu opens a Settings window with Launch at Login, the Keep Mac Awake times and updates, so the menu is shorter.</li>
-<li>Check for Updates… in Settings looks for a new version right away, and Settings shows the version you have.</li>
+<li>Works with the new Deck tab in Pouf for iPhone and iPad: its buttons can press keyboard shortcuts on your Mac, such as ⌘C or Mission Control, on your Mac's own keyboard layout.</li>
+<li>Deck buttons can also open a website in your Mac's default browser.</li>
 </ul>
 ]]></description>
             <description xml:lang="tr"><![CDATA[
 <ul>
-<li>Pouf Helper artık güncellemeleri denetleyip senin için kurabiliyor. Önce sana sorar; otomatik denetlemeyi Ayarlar'dan açıp kapatabilirsin.</li>
-<li>Menüdeki Ayarlar…, Oturum açınca başlat, Mac'i uyanık tutma süreleri ve güncellemelerin olduğu bir Ayarlar penceresi açar; menü de kısalır.</li>
-<li>Ayarlar'daki Güncellemeleri Denetle… yeni bir sürümü hemen arar; kullandığın sürüm de Ayarlar'da görünür.</li>
+<li>iPhone ve iPad'deki Pouf'un yeni Deck sekmesiyle çalışır: tuşları Mac'inde ⌘C veya Mission Control gibi klavye kısayollarına, Mac'inin kendi klavye düzeniyle basabilir.</li>
+<li>Deck tuşları bir web sitesini de Mac'inin varsayılan tarayıcısında açabilir.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/kaancakr/pouf-app/releases/download/helper-v1.1.0/Pouf-Helper-1.1.0.dmg" length="2165773" type="application/octet-stream" sparkle:edSignature="fgetCVz5Nf/RUd84GaIQXQzDrd42JzVcnAXP7M5WE4LDw1+n7JtnfItrbITcDvkSsDS3bYqUi810+cGqvOPZDw=="></enclosure>
+            <enclosure url="https://github.com/kaancakr/pouf-app/releases/download/helper-v1.2.0/Pouf-Helper-1.2.0.dmg" length="2202316" type="application/octet-stream" sparkle:edSignature="fLLzyXrXeXWAurqz9obGQN6/hVh5NgUwEKNV5PQD3z7Q9pMhdDhgYOmUJD9tWvSNnuS1ekCZNgxM8KNQottZBw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Er4Nn8y0joiJkWumulimV6+Vcv3NI9un9F7rlEju20Pk9Ieoe5asunWp9TwfqGMXHPBWxhoBRn5UzFheyXjEAA==
-length: 2191
+edSignature: lvhuFxPj9+asCVuE/7RoG955MjbR4G+UGPdB6mg4Ol6y3E9lMjUWEs3k4OvQ6aHfH8yt8po9mcSjiUDeP0koCg==
+length: 1887
 -->

@@ -6,27 +6,27 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <link>https://kaancakr.github.io/pouf-app/appcast.xml</link>
         <language>en</language>
         <item>
-            <title>Pouf Helper 1.2.0</title>
-            <pubDate>Wed, 02 Dec 2026 15:54:24 +0000</pubDate>
-            <sparkle:version>4</sparkle:version>
-            <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+            <title>Pouf Helper 1.2.1</title>
+            <pubDate>Mon, 21 Dec 2026 08:57:11 +0000</pubDate>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <description xml:lang="en"><![CDATA[
 <ul>
-<li>Works with the new Deck tab in Pouf for iPhone and iPad: its buttons can press keyboard shortcuts on your Mac, such as ⌘C or Mission Control, on your Mac's own keyboard layout.</li>
-<li>Deck buttons can also open a website in your Mac's default browser.</li>
+<li>The keys of your paired iPhones and iPads are now kept in the Mac's data protection keychain, where they stay on this Mac and only Pouf Helper can read them. Pairings you already have move there the first time this version opens, so there's no need to pair again.</li>
+<li>Updates come from a newer version of Sparkle, the update framework, with its latest security fixes.</li>
 </ul>
 ]]></description>
             <description xml:lang="tr"><![CDATA[
 <ul>
-<li>iPhone ve iPad'deki Pouf'un yeni Deck sekmesiyle çalışır: tuşları Mac'inde ⌘C veya Mission Control gibi klavye kısayollarına, Mac'inin kendi klavye düzeniyle basabilir.</li>
-<li>Deck tuşları bir web sitesini de Mac'inin varsayılan tarayıcısında açabilir.</li>
+<li>Eşleştirdiğin iPhone ve iPad'lerin anahtarları artık Mac'in veri koruma anahtar zincirinde saklanıyor: bu Mac'te kalıyorlar ve onları yalnızca Pouf Helper okuyabiliyor. Mevcut eşleştirmelerin bu sürüm ilk açıldığında oraya taşınır, yeniden eşleştirmen gerekmez.</li>
+<li>Güncellemeler, en son güvenlik düzeltmelerini içeren daha yeni bir Sparkle (güncelleme altyapısı) sürümüyle geliyor.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://github.com/kaancakr/pouf-app/releases/download/helper-v1.2.0/Pouf-Helper-1.2.0.dmg" length="2202316" type="application/octet-stream" sparkle:edSignature="fLLzyXrXeXWAurqz9obGQN6/hVh5NgUwEKNV5PQD3z7Q9pMhdDhgYOmUJD9tWvSNnuS1ekCZNgxM8KNQottZBw=="></enclosure>
+            <enclosure url="https://github.com/kaancakr/pouf-app/releases/download/helper-v1.2.1/Pouf-Helper-1.2.1.dmg" length="2234293" type="application/octet-stream" sparkle:edSignature="p7gN8OBSdlwWQBbtsGx9AQTe6UmSabUu+LJEG88x10pu+9QpCLRZSDX8mWdR+zC1BDrITcbhOdwxNQzvot4ADg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: lvhuFxPj9+asCVuE/7RoG955MjbR4G+UGPdB6mg4Ol6y3E9lMjUWEs3k4OvQ6aHfH8yt8po9mcSjiUDeP0koCg==
-length: 1887
+edSignature: zkgj9ehJBKa71uOrOXMnFmrzgy1UqorYJSkX9D4III4uGaZYZ/d9Ra3eomxG6fHmncSCXMcT0w+n1e9GdY4CDg==
+length: 2152
 -->

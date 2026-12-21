@@ -72,7 +72,7 @@ The pages don't show a SHA-256: it would sit beside the file it describes, so an
 
 ## Support email
 
-`pufmachelper@gmail.com`, on the privacy and support pages in both languages. The iPhone app shows the same address, so change both together.
+`poufmachelper@gmail.com`, on the privacy and support pages in both languages. The iPhone app doesn't show the address itself: its Contact Support button opens the support page.
 
 ## App Store link
 
